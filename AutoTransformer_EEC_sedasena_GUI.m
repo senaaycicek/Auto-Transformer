@@ -4,7 +4,7 @@ function AutoTransformer_GUI()
     % This script retrieves data from a two-winding transformer and
     % calculates autotransformer performance.
     
-    % --- 1. MAIN WINDOW DESIGN ---
+    % --- 1. MAIN WINDOW DESIGN CODE ---
     fig = figure('Name', 'Auto-Transformer Analysis Tool', ...
                  'NumberTitle', 'off', ...
                  'Position', [200, 200, 600, 500], ... % x, y, width, height
